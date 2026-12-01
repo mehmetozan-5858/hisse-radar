@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-30T14:19:31.335224+00:00",
+  "updated_at": "2026-12-01T04:56:49.043774+00:00",
   "score_version": "0.7.0",
   "current_score_max": 80,
   "universe_size": 20,
   "quote_provider": "Yahoo Finance chart / cache fallback",
   "fmp_refresh_symbols": [
-    "QCOM",
-    "INTC"
+    "AAPL",
+    "MSFT"
   ],
   "quote_status": {
     "fresh": 20,
@@ -16,15 +16,11 @@
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "price": 358.54,
-      "change": 2.96,
-      "changePercentage": 0.8324,
-      "volume": 22683900,
+      "price": 354.0,
+      "change": -4.54,
+      "changePercentage": -1.2662,
+      "volume": 62154800,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          278.85
-        ],
         [
           "2025-12-01",
           283.1
@@ -1024,19 +1020,23 @@
         [
           "2026-11-27",
           358.54
+        ],
+        [
+          "2026-11-30",
+          354.0
         ]
       ],
-      "dayLow": 355.64,
-      "dayHigh": 359.5,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 352.11,
+      "dayHigh": 359.44,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
         "revenueGrowth": 0.1505979656911628,
         "netIncomeGrowth": 0.18002856887777877,
         "epsGrowth": 0.20293724966622156,
-        "pe": 39.46503884572697,
-        "peg": 1.9294018991244273
+        "pe": 39.289678135405104,
+        "peg": 1.9208287088420248
       },
       "analyst": {
         "targetConsensus": 341.03,
@@ -1153,18 +1153,18 @@
       },
       "freshness": {
         "quote": true,
-        "growth": false,
-        "ratios": false,
-        "analyst": false
+        "growth": true,
+        "ratios": true,
+        "analyst": true
       },
       "radar": {
-        "score": 40,
+        "score": 36,
         "max": 80,
         "components": {
           "analyst": 1,
           "growth": 13,
           "valuation": 6,
-          "momentum": 6,
+          "momentum": 2,
           "insider": 10,
           "institutional": 4
         }
@@ -1173,15 +1173,11 @@
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 492.85,
-      "change": 2.92,
-      "changePercentage": 0.596,
-      "volume": 12489400,
+      "price": 487.2,
+      "change": -5.65,
+      "changePercentage": -1.1464,
+      "volume": 40253000,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          492.01
-        ],
         [
           "2025-12-01",
           486.74
@@ -2181,19 +2177,23 @@
         [
           "2026-11-27",
           492.85
+        ],
+        [
+          "2026-11-30",
+          487.2
         ]
       ],
-      "dayLow": 488.83,
-      "dayHigh": 500.47,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 485.79,
+      "dayHigh": 495.9,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
         "revenueGrowth": 0.1778868679984666,
         "netIncomeGrowth": 0.3134279990572708,
         "epsGrowth": 0.3138686131386862,
-        "pe": 25.517187500000002,
-        "peg": 0.7054751838235287
+        "pe": 25.375,
+        "peg": 0.701544117647058
       },
       "analyst": {
         "targetConsensus": 617.36,
@@ -2304,18 +2304,18 @@
       },
       "freshness": {
         "quote": true,
-        "growth": false,
-        "ratios": false,
-        "analyst": false
+        "growth": true,
+        "ratios": true,
+        "analyst": true
       },
       "radar": {
-        "score": 64,
+        "score": 60,
         "max": 80,
         "components": {
           "analyst": 13,
           "growth": 15,
           "valuation": 10,
-          "momentum": 6,
+          "momentum": 2,
           "insider": 10,
           "institutional": 10
         }
@@ -2324,15 +2324,11 @@
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 150.49,
-      "change": 1.19,
-      "changePercentage": 0.7971,
-      "volume": 185759600,
+      "price": 152.55,
+      "change": 2.06,
+      "changePercentage": 1.3689,
+      "volume": 281439000,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          177.0
-        ],
         [
           "2025-12-01",
           179.92
@@ -3332,11 +3328,15 @@
         [
           "2026-11-27",
           150.49
+        ],
+        [
+          "2026-11-30",
+          152.55
         ]
       ],
-      "dayLow": 145.39,
-      "dayHigh": 151.98,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 146.88,
+      "dayHigh": 153.47,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -3458,13 +3458,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 66,
+        "score": 68,
         "max": 80,
         "components": {
           "analyst": 15,
           "growth": 15,
           "valuation": 10,
-          "momentum": 6,
+          "momentum": 8,
           "insider": 10,
           "institutional": 10
         }
@@ -3473,15 +3473,11 @@
     {
       "symbol": "AMZN",
       "name": "Amazon.com, Inc.",
-      "price": 254.12,
-      "change": 9.69,
-      "changePercentage": 3.9643,
-      "volume": 27263100,
+      "price": 258.74,
+      "change": 4.62,
+      "changePercentage": 1.818,
+      "volume": 45621600,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          233.22
-        ],
         [
           "2025-12-01",
           233.88
@@ -4481,11 +4477,15 @@
         [
           "2026-11-27",
           254.12
+        ],
+        [
+          "2026-11-30",
+          258.74
         ]
       ],
-      "dayLow": 248.45,
-      "dayHigh": 255.28,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 255.63,
+      "dayHigh": 261.19,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -4607,13 +4607,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 65,
+        "score": 64,
         "max": 80,
         "components": {
           "analyst": 13,
           "growth": 13,
           "valuation": 10,
-          "momentum": 9,
+          "momentum": 8,
           "insider": 10,
           "institutional": 10
         }
@@ -4622,15 +4622,11 @@
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": 274.96,
-      "change": 1.86,
-      "changePercentage": 0.6811,
-      "volume": 22623000,
+      "price": 295.16,
+      "change": 20.2,
+      "changePercentage": 7.3465,
+      "volume": 70342500,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          320.18
-        ],
         [
           "2025-12-01",
           314.89
@@ -5630,11 +5626,15 @@
         [
           "2026-11-27",
           274.96
+        ],
+        [
+          "2026-11-30",
+          295.16
         ]
       ],
-      "dayLow": 270.03,
-      "dayHigh": 279.58,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 278.3,
+      "dayHigh": 296.0,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -5764,13 +5764,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 66,
+        "score": 70,
         "max": 80,
         "components": {
           "analyst": 15,
           "growth": 15,
           "valuation": 10,
-          "momentum": 6,
+          "momentum": 10,
           "insider": 10,
           "institutional": 10
         }
@@ -5779,15 +5779,11 @@
     {
       "symbol": "META",
       "name": "Meta Platforms, Inc.",
-      "price": 628.96,
-      "change": 19.07,
-      "changePercentage": 3.1268,
-      "volume": 11143500,
+      "price": 633.47,
+      "change": 4.5099,
+      "changePercentage": 0.717,
+      "volume": 19341800,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          647.95
-        ],
         [
           "2025-12-01",
           640.87
@@ -6787,11 +6783,15 @@
         [
           "2026-11-27",
           628.96
+        ],
+        [
+          "2026-11-30",
+          633.47
         ]
       ],
-      "dayLow": 620.8,
-      "dayHigh": 636.62,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 621.8,
+      "dayHigh": 641.85,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -6915,13 +6915,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 57,
+        "score": 54,
         "max": 80,
         "components": {
           "analyst": 15,
           "growth": 7,
           "valuation": 10,
-          "momentum": 9,
+          "momentum": 6,
           "insider": 10,
           "institutional": 6
         }
@@ -6930,15 +6930,11 @@
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 400.0,
-      "change": 19.86,
-      "changePercentage": 5.2244,
-      "volume": 26634600,
+      "price": 413.73,
+      "change": 13.73,
+      "changePercentage": 3.4325,
+      "volume": 46424800,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          430.17
-        ],
         [
           "2025-12-01",
           430.14
@@ -7938,11 +7934,15 @@
         [
           "2026-11-27",
           400.0
+        ],
+        [
+          "2026-11-30",
+          413.73
         ]
       ],
-      "dayLow": 384.66,
-      "dayHigh": 401.18,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 404.11,
+      "dayHigh": 417.0,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -8066,13 +8066,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 42,
+        "score": 38,
         "max": 80,
         "components": {
-          "analyst": 10,
+          "analyst": 7,
           "growth": 0,
           "valuation": 2,
-          "momentum": 10,
+          "momentum": 9,
           "insider": 10,
           "institutional": 10
         }
@@ -8081,15 +8081,11 @@
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "price": 424.54,
-      "change": 18.51,
-      "changePercentage": 4.5588,
-      "volume": 22329200,
+      "price": 427.78,
+      "change": 3.24,
+      "changePercentage": 0.7632,
+      "volume": 28543500,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          217.53
-        ],
         [
           "2025-12-01",
           219.76
@@ -9089,11 +9085,15 @@
         [
           "2026-11-27",
           424.54
+        ],
+        [
+          "2026-11-30",
+          427.78
         ]
       ],
-      "dayLow": 398.59,
-      "dayHigh": 426.88,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 426.47,
+      "dayHigh": 437.32,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -9217,13 +9217,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 60,
+        "score": 56,
         "max": 80,
         "components": {
           "analyst": 15,
           "growth": 15,
           "valuation": 10,
-          "momentum": 10,
+          "momentum": 6,
           "insider": 10,
           "institutional": 0
         }
@@ -9232,15 +9232,11 @@
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
-      "price": 312.34,
-      "change": 11.48,
-      "changePercentage": 3.8157,
-      "volume": 17092000,
+      "price": 324.3,
+      "change": 11.96,
+      "changePercentage": 3.8292,
+      "volume": 35570300,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          402.96
-        ],
         [
           "2025-12-01",
           386.08
@@ -10240,11 +10236,15 @@
         [
           "2026-11-27",
           312.34
+        ],
+        [
+          "2026-11-30",
+          324.3
         ]
       ],
-      "dayLow": 304.75,
-      "dayHigh": 313.13,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 318.8,
+      "dayHigh": 329.82,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -10381,15 +10381,11 @@
     {
       "symbol": "ORCL",
       "name": "Oracle Corporation",
-      "price": 107.13,
-      "change": 3.25,
-      "changePercentage": 3.1286,
-      "volume": 15508600,
+      "price": 110.44,
+      "change": 3.31,
+      "changePercentage": 3.0897,
+      "volume": 35476600,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          201.95
-        ],
         [
           "2025-12-01",
           200.94
@@ -11389,11 +11385,15 @@
         [
           "2026-11-27",
           107.13
+        ],
+        [
+          "2026-11-30",
+          110.44
         ]
       ],
-      "dayLow": 104.03,
-      "dayHigh": 107.54,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 108.12,
+      "dayHigh": 111.75,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -11532,15 +11532,11 @@
     {
       "symbol": "NFLX",
       "name": "Netflix, Inc.",
-      "price": 60.93,
-      "change": 1.52,
-      "changePercentage": 2.5585,
-      "volume": 21680700,
+      "price": 61.58,
+      "change": 0.65,
+      "changePercentage": 1.0668,
+      "volume": 47533300,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          107.58
-        ],
         [
           "2025-12-01",
           109.13
@@ -12540,11 +12536,15 @@
         [
           "2026-11-27",
           60.93
+        ],
+        [
+          "2026-11-30",
+          61.58
         ]
       ],
-      "dayLow": 59.98,
-      "dayHigh": 61.12,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 59.87,
+      "dayHigh": 61.84,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -12668,13 +12668,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 57,
+        "score": 56,
         "max": 80,
         "components": {
           "analyst": 15,
           "growth": 13,
           "valuation": 10,
-          "momentum": 9,
+          "momentum": 8,
           "insider": 10,
           "institutional": 0
         }
@@ -12683,15 +12683,11 @@
     {
       "symbol": "JPM",
       "name": "JPMorgan Chase & Co.",
-      "price": 322.96,
-      "change": 6.22,
-      "changePercentage": 1.9638,
-      "volume": 3540200,
+      "price": 322.31,
+      "change": -0.65,
+      "changePercentage": -0.2013,
+      "volume": 9317300,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          313.08
-        ],
         [
           "2025-12-01",
           308.92
@@ -13691,11 +13687,15 @@
         [
           "2026-11-27",
           322.96
+        ],
+        [
+          "2026-11-30",
+          322.31
         ]
       ],
-      "dayLow": 321.37,
-      "dayHigh": 324.99,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 322.17,
+      "dayHigh": 327.0,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -13746,13 +13746,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 42,
+        "score": 38,
         "max": 70,
         "components": {
           "analyst": 10,
           "growth": 4,
           "valuation": 10,
-          "momentum": 8,
+          "momentum": 4,
           "insider": 10,
           "institutional": null
         }
@@ -13761,15 +13761,11 @@
     {
       "symbol": "V",
       "name": "Visa Inc.",
-      "price": 429.56,
-      "change": 5.17,
-      "changePercentage": 1.2182,
-      "volume": 3689500,
+      "price": 428.75,
+      "change": -0.81,
+      "changePercentage": -0.1886,
+      "volume": 13703000,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          334.44
-        ],
         [
           "2025-12-01",
           330.39
@@ -14769,11 +14765,15 @@
         [
           "2026-11-27",
           429.56
+        ],
+        [
+          "2026-11-30",
+          428.75
         ]
       ],
-      "dayLow": 423.02,
-      "dayHigh": 432.01,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 425.81,
+      "dayHigh": 431.0,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -14897,13 +14897,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 47,
+        "score": 43,
         "max": 80,
         "components": {
           "analyst": 4,
           "growth": 13,
           "valuation": 6,
-          "momentum": 8,
+          "momentum": 4,
           "insider": 10,
           "institutional": 6
         }
@@ -14912,15 +14912,11 @@
     {
       "symbol": "MA",
       "name": "Mastercard Incorporated",
-      "price": 666.96,
-      "change": 6.9901,
-      "changePercentage": 1.0591,
-      "volume": 1668400,
+      "price": 663.77,
+      "change": -3.19,
+      "changePercentage": -0.4783,
+      "volume": 5054400,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          550.53
-        ],
         [
           "2025-12-01",
           543.97
@@ -15920,11 +15916,15 @@
         [
           "2026-11-27",
           666.96
+        ],
+        [
+          "2026-11-30",
+          663.77
         ]
       ],
-      "dayLow": 660.0,
-      "dayHigh": 669.26,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 658.46,
+      "dayHigh": 668.11,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -16048,13 +16048,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 33,
+        "score": 29,
         "max": 80,
         "components": {
           "analyst": 0,
           "growth": 0,
           "valuation": 5,
-          "momentum": 8,
+          "momentum": 4,
           "insider": 10,
           "institutional": 10
         }
@@ -16063,15 +16063,11 @@
     {
       "symbol": "COST",
       "name": "Costco Wholesale Corporation",
-      "price": 1097.8101,
-      "change": 11.0,
-      "changePercentage": 1.0121,
-      "volume": 1367000,
+      "price": 1079.73,
+      "change": -18.0801,
+      "changePercentage": -1.6469,
+      "volume": 4383700,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          913.59
-        ],
         [
           "2025-12-01",
           911.96
@@ -17071,11 +17067,15 @@
         [
           "2026-11-27",
           1097.8101
+        ],
+        [
+          "2026-11-30",
+          1079.73
         ]
       ],
-      "dayLow": 1086.04,
-      "dayHigh": 1101.3,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 1079.13,
+      "dayHigh": 1096.8,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -17199,13 +17199,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 37,
+        "score": 34,
         "max": 80,
         "components": {
-          "analyst": 1,
+          "analyst": 4,
           "growth": 10,
           "valuation": 2,
-          "momentum": 8,
+          "momentum": 2,
           "insider": 10,
           "institutional": 6
         }
@@ -17214,15 +17214,11 @@
     {
       "symbol": "WMT",
       "name": "Walmart Inc.",
-      "price": 133.13,
-      "change": 1.19,
-      "changePercentage": 0.9019,
-      "volume": 10879700,
+      "price": 130.03,
+      "change": -3.1,
+      "changePercentage": -2.3286,
+      "volume": 44124500,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          110.51
-        ],
         [
           "2025-12-01",
           111.53
@@ -18222,11 +18218,15 @@
         [
           "2026-11-27",
           133.13
+        ],
+        [
+          "2026-11-30",
+          130.03
         ]
       ],
-      "dayLow": 131.69,
-      "dayHigh": 133.16,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 128.75,
+      "dayHigh": 133.0,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -18350,13 +18350,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 33,
+        "score": 31,
         "max": 80,
         "components": {
-          "analyst": 1,
+          "analyst": 4,
           "growth": 10,
           "valuation": 2,
-          "momentum": 6,
+          "momentum": 1,
           "insider": 10,
           "institutional": 4
         }
@@ -18365,15 +18365,11 @@
     {
       "symbol": "CRM",
       "name": "Salesforce, Inc.",
-      "price": 198.21,
-      "change": 1.0,
-      "changePercentage": 0.5071,
-      "volume": 2515300,
+      "price": 193.56,
+      "change": -4.65,
+      "changePercentage": -2.346,
+      "volume": 11690200,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          230.54
-        ],
         [
           "2025-12-01",
           232.83
@@ -19373,11 +19369,15 @@
         [
           "2026-11-27",
           198.21
+        ],
+        [
+          "2026-11-30",
+          193.56
         ]
       ],
-      "dayLow": 196.65,
-      "dayHigh": 200.39,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 193.54,
+      "dayHigh": 197.9,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -19501,13 +19501,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 27,
+        "score": 22,
         "max": 80,
         "components": {
           "analyst": 0,
           "growth": 0,
           "valuation": 5,
-          "momentum": 6,
+          "momentum": 1,
           "insider": 10,
           "institutional": 6
         }
@@ -19516,15 +19516,11 @@
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc.",
-      "price": 172.17,
-      "change": 8.58,
-      "changePercentage": 5.2448,
-      "volume": 15054500,
+      "price": 168.39,
+      "change": -3.78,
+      "changePercentage": -2.1955,
+      "volume": 29984700,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          168.45
-        ],
         [
           "2025-12-01",
           167.49
@@ -20524,11 +20520,15 @@
         [
           "2026-11-27",
           172.17
+        ],
+        [
+          "2026-11-30",
+          168.39
         ]
       ],
-      "dayLow": 164.8,
-      "dayHigh": 173.22,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 168.29,
+      "dayHigh": 174.17,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -20652,13 +20652,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 64,
+        "score": 55,
         "max": 80,
         "components": {
           "analyst": 15,
           "growth": 15,
           "valuation": 10,
-          "momentum": 10,
+          "momentum": 1,
           "insider": 10,
           "institutional": 4
         }
@@ -20667,15 +20667,11 @@
     {
       "symbol": "QCOM",
       "name": "QUALCOMM Incorporated",
-      "price": 179.27,
-      "change": 10.61,
-      "changePercentage": 6.2908,
-      "volume": 9767700,
+      "price": 170.73,
+      "change": -8.54,
+      "changePercentage": -4.7638,
+      "volume": 22493200,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          168.09
-        ],
         [
           "2025-12-01",
           168.04
@@ -21675,11 +21671,15 @@
         [
           "2026-11-27",
           179.27
+        ],
+        [
+          "2026-11-30",
+          170.73
         ]
       ],
-      "dayLow": 170.37,
-      "dayHigh": 180.4,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 170.56,
+      "dayHigh": 181.46,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -21801,13 +21801,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 25,
+        "score": 16,
         "max": 80,
         "components": {
           "analyst": 0,
           "growth": 0,
           "valuation": 5,
-          "momentum": 10,
+          "momentum": 1,
           "insider": 10,
           "institutional": 0
         }
@@ -21816,15 +21816,11 @@
     {
       "symbol": "INTC",
       "name": "Intel Corporation",
-      "price": 57.4,
-      "change": 2.93,
-      "changePercentage": 5.3791,
-      "volume": 76574100,
+      "price": 59.2,
+      "change": 1.8,
+      "changePercentage": 3.1359,
+      "volume": 125906700,
       "dailyCloses": [
-        [
-          "2025-11-28",
-          40.56
-        ],
         [
           "2025-12-01",
           40.01
@@ -22824,11 +22820,15 @@
         [
           "2026-11-27",
           57.4
+        ],
+        [
+          "2026-11-30",
+          59.2
         ]
       ],
-      "dayLow": 54.55,
-      "dayHigh": 58.38,
-      "lastBarAt": "2026-11-27T14:30:00+00:00",
+      "dayLow": 57.52,
+      "dayHigh": 59.57,
+      "lastBarAt": "2026-11-30T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -22947,18 +22947,18 @@
       },
       "freshness": {
         "quote": true,
-        "growth": true,
-        "ratios": true,
-        "analyst": true
+        "growth": false,
+        "ratios": false,
+        "analyst": false
       },
       "radar": {
-        "score": 70,
+        "score": 69,
         "max": 80,
         "components": {
           "analyst": 15,
           "growth": 15,
           "valuation": 10,
-          "momentum": 10,
+          "momentum": 9,
           "insider": 10,
           "institutional": 10
         }
