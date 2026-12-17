@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:06:08.954759+00:00",
+  "updatedAt": "2026-12-17T15:19:57.506618+00:00",
   "source": "SEC EDGAR companyfacts",
   "stocks": {
     "AAPL": {
@@ -228,10 +228,41 @@
       "cik": 1730168,
       "company": "Broadcom Inc.",
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
-      "fiscalYear": 2025,
-      "previousFiscalYear": 2024,
+      "fiscalYear": 2026,
+      "previousFiscalYear": 2025,
       "currency": "USD",
       "current": {
+        "revenue": {
+          "value": 106531000000,
+          "end": "2026-11-01",
+          "filed": "2026-12-16",
+          "accession": "0001730168-26-000094",
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+        },
+        "netIncome": null,
+        "assets": {
+          "value": 203203000000,
+          "end": "2026-11-01",
+          "filed": "2026-12-16",
+          "accession": "0001730168-26-000094",
+          "tag": "Assets"
+        },
+        "liabilities": {
+          "value": 90715000000,
+          "end": "2026-11-01",
+          "filed": "2026-12-16",
+          "accession": "0001730168-26-000094",
+          "tag": "Liabilities"
+        },
+        "equity": {
+          "value": 112488000000,
+          "end": "2026-11-01",
+          "filed": "2026-12-16",
+          "accession": "0001730168-26-000094",
+          "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"
+        }
+      },
+      "previous": {
         "revenue": {
           "value": 63887000000,
           "end": "2025-11-02",
@@ -259,43 +290,6 @@
           "end": "2025-11-02",
           "filed": "2025-12-18",
           "accession": "0001730168-25-000121",
-          "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"
-        }
-      },
-      "previous": {
-        "revenue": {
-          "value": 51574000000,
-          "end": "2024-11-03",
-          "filed": "2024-12-20",
-          "accession": "0001730168-24-000139",
-          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
-        },
-        "netIncome": {
-          "value": 5895000000,
-          "end": "2024-11-03",
-          "filed": "2024-12-20",
-          "accession": "0001730168-24-000139",
-          "tag": "NetIncomeLoss"
-        },
-        "assets": {
-          "value": 165645000000,
-          "end": "2024-11-03",
-          "filed": "2024-12-20",
-          "accession": "0001730168-24-000139",
-          "tag": "Assets"
-        },
-        "liabilities": {
-          "value": 97967000000,
-          "end": "2024-11-03",
-          "filed": "2024-12-20",
-          "accession": "0001730168-24-000139",
-          "tag": "Liabilities"
-        },
-        "equity": {
-          "value": 67678000000,
-          "end": "2024-11-03",
-          "filed": "2024-12-20",
-          "accession": "0001730168-24-000139",
           "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"
         }
       }
