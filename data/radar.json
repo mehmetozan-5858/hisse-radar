@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18T02:40:05.648670+00:00",
+  "updated_at": "2026-12-18T09:59:37.760805+00:00",
   "score_version": "0.7.0",
   "current_score_max": 80,
   "universe_size": 20,
   "quote_provider": "Yahoo Finance chart / cache fallback",
   "fmp_refresh_symbols": [
-    "AVGO",
-    "ORCL"
+    "NFLX",
+    "JPM"
   ],
   "quote_status": {
     "fresh": 20,
@@ -5779,10 +5779,10 @@
     {
       "symbol": "META",
       "name": "Meta Platforms, Inc.",
-      "price": 677.91,
-      "change": 20.19,
-      "changePercentage": 3.0697,
-      "volume": 13283000,
+      "price": 703.8,
+      "change": 25.89,
+      "changePercentage": 3.8191,
+      "volume": 16970200,
       "dailyCloses": [
         [
           "2025-12-18",
@@ -6783,11 +6783,15 @@
         [
           "2026-12-16",
           677.91
+        ],
+        [
+          "2026-12-17",
+          703.8
         ]
       ],
-      "dayLow": 661.55,
-      "dayHigh": 681.31,
-      "lastBarAt": "2026-12-16T14:30:00+00:00",
+      "dayLow": 687.5,
+      "dayHigh": 712.45,
+      "lastBarAt": "2026-12-17T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -6911,10 +6915,10 @@
         "analyst": false
       },
       "radar": {
-        "score": 55,
+        "score": 52,
         "max": 80,
         "components": {
-          "analyst": 13,
+          "analyst": 10,
           "growth": 7,
           "valuation": 10,
           "momentum": 9,
@@ -12547,8 +12551,8 @@
         "revenueGrowth": 0.15851068919677527,
         "netIncomeGrowth": 0.26052182421408804,
         "epsGrowth": 0.2709359605911332,
-        "pe": 16.7878125,
-        "peg": 0.3896039504716984
+        "pe": 17.181818181818183,
+        "peg": 0.3987478559176675
       },
       "analyst": {
         "targetConsensus": 86.25,
@@ -12659,9 +12663,9 @@
       },
       "freshness": {
         "quote": true,
-        "growth": false,
-        "ratios": false,
-        "analyst": false
+        "growth": true,
+        "ratios": true,
+        "analyst": true
       },
       "radar": {
         "score": 56,
@@ -13698,8 +13702,8 @@
         "revenueGrowth": 0.03307372160612137,
         "netIncomeGrowth": -0.02433685074652392,
         "epsGrowth": 0.013137948458817664,
-        "pe": 12.290619765494139,
-        "peg": 0.6812033913861555
+        "pe": 12.600502512562814,
+        "peg": 0.6983785365182084
       },
       "analyst": {
         "targetConsensus": 371.42,
@@ -13737,9 +13741,9 @@
       },
       "freshness": {
         "quote": true,
-        "growth": false,
-        "ratios": false,
-        "analyst": false
+        "growth": true,
+        "ratios": true,
+        "analyst": true
       },
       "radar": {
         "score": 46,
@@ -19512,10 +19516,10 @@
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc.",
-      "price": 182.96,
-      "change": 5.0,
-      "changePercentage": 2.8096,
-      "volume": 17660500,
+      "price": 194.8,
+      "change": 11.84,
+      "changePercentage": 6.4714,
+      "volume": 20264500,
       "dailyCloses": [
         [
           "2025-12-18",
@@ -20516,11 +20520,15 @@
         [
           "2026-12-16",
           182.96
+        ],
+        [
+          "2026-12-17",
+          194.8
         ]
       ],
-      "dayLow": 177.23,
-      "dayHigh": 184.04,
-      "lastBarAt": "2026-12-16T14:30:00+00:00",
+      "dayLow": 186.74,
+      "dayHigh": 195.95,
+      "lastBarAt": "2026-12-17T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -20644,13 +20652,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 61,
+        "score": 59,
         "max": 80,
         "components": {
-          "analyst": 13,
+          "analyst": 10,
           "growth": 15,
           "valuation": 10,
-          "momentum": 9,
+          "momentum": 10,
           "insider": 10,
           "institutional": 4
         }
