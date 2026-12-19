@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-19T13:31:10.666847+00:00",
+  "updated_at": "2026-12-19T17:50:27.132916+00:00",
   "score_version": "0.7.0",
   "current_score_max": 80,
   "universe_size": 20,
   "quote_provider": "Yahoo Finance chart / cache fallback",
   "fmp_refresh_symbols": [
-    "AAPL",
-    "MSFT"
+    "NVDA",
+    "AMZN"
   ],
   "quote_status": {
     "fresh": 20,
@@ -1153,9 +1153,9 @@
       },
       "freshness": {
         "quote": true,
-        "growth": true,
-        "ratios": true,
-        "analyst": true
+        "growth": false,
+        "ratios": false,
+        "analyst": false
       },
       "radar": {
         "score": 46,
@@ -2304,9 +2304,9 @@
       },
       "freshness": {
         "quote": true,
-        "growth": true,
-        "ratios": true,
-        "analyst": true
+        "growth": false,
+        "ratios": false,
+        "analyst": false
       },
       "radar": {
         "score": 69,
@@ -3343,8 +3343,8 @@
         "revenueGrowth": 0.654735357900948,
         "netIncomeGrowth": 0.6474615806805708,
         "epsGrowth": 0.6599326599326597,
-        "pe": 13.185026737967915,
-        "peg": 0.1011932108811904
+        "pe": 15.103743315508021,
+        "peg": 0.11591908858405019
       },
       "analyst": {
         "targetConsensus": 246.18,
@@ -3453,9 +3453,9 @@
       },
       "freshness": {
         "quote": true,
-        "growth": false,
-        "ratios": false,
-        "analyst": false
+        "growth": true,
+        "ratios": true,
+        "analyst": true
       },
       "radar": {
         "score": 69,
@@ -4492,8 +4492,8 @@
         "revenueGrowth": 0.12377754683294695,
         "netIncomeGrowth": 0.3109303267620848,
         "epsGrowth": 0.2879858657243816,
-        "pe": 19.959330143540665,
-        "peg": 0.2699939405908597
+        "pe": 21.082934609250398,
+        "peg": 0.2851931679787906
       },
       "analyst": {
         "targetConsensus": 327.9,
@@ -4602,9 +4602,9 @@
       },
       "freshness": {
         "quote": true,
-        "growth": false,
-        "ratios": false,
-        "analyst": false
+        "growth": true,
+        "ratios": true,
+        "analyst": true
       },
       "radar": {
         "score": 64,
