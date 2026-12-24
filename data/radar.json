@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T03:39:33.473770+00:00",
+  "updated_at": "2026-12-24T11:53:31.647296+00:00",
   "score_version": "0.7.0",
   "current_score_max": 80,
   "universe_size": 20,
   "quote_provider": "Yahoo Finance chart / cache fallback",
   "fmp_refresh_symbols": [
-    "QCOM",
-    "INTC"
+    "AAPL",
+    "MSFT"
   ],
   "quote_status": {
     "fresh": 20,
@@ -1035,11 +1035,11 @@
         "revenueGrowth": 0.1505979656911628,
         "netIncomeGrowth": 0.18002856887777877,
         "epsGrowth": 0.20293724966622156,
-        "pe": 37.843695893451724,
-        "peg": 1.8501362436798596
+        "pe": 38.00554938956715,
+        "peg": 1.8580490812677248
       },
       "analyst": {
-        "targetConsensus": 340.6,
+        "targetConsensus": 343.7,
         "targetHigh": 400,
         "targetLow": 245,
         "targetMedian": 355
@@ -1153,15 +1153,15 @@
       },
       "freshness": {
         "quote": true,
-        "growth": false,
-        "ratios": false,
-        "analyst": false
+        "growth": true,
+        "ratios": true,
+        "analyst": true
       },
       "radar": {
-        "score": 40,
+        "score": 43,
         "max": 80,
         "components": {
-          "analyst": 1,
+          "analyst": 4,
           "growth": 13,
           "valuation": 6,
           "momentum": 6,
@@ -2192,8 +2192,8 @@
         "revenueGrowth": 0.1778868679984666,
         "netIncomeGrowth": 0.3134279990572708,
         "epsGrowth": 0.3138686131386862,
-        "pe": 23.929688020833336,
-        "peg": 0.6615854923406856
+        "pe": 23.969270833333333,
+        "peg": 0.6626798406862737
       },
       "analyst": {
         "targetConsensus": 617.97,
@@ -2304,9 +2304,9 @@
       },
       "freshness": {
         "quote": true,
-        "growth": false,
-        "ratios": false,
-        "analyst": false
+        "growth": true,
+        "ratios": true,
+        "analyst": true
       },
       "radar": {
         "score": 66,
@@ -5779,10 +5779,10 @@
     {
       "symbol": "META",
       "name": "Meta Platforms, Inc.",
-      "price": 732.04,
-      "change": 9.55,
-      "changePercentage": 1.3218,
-      "volume": 11998200,
+      "price": 730.22,
+      "change": -1.82,
+      "changePercentage": -0.2486,
+      "volume": 8104900,
       "dailyCloses": [
         [
           "2025-12-24",
@@ -6783,11 +6783,15 @@
         [
           "2026-12-22",
           732.04
+        ],
+        [
+          "2026-12-23",
+          730.22
         ]
       ],
-      "dayLow": 725.08,
-      "dayHigh": 735.86,
-      "lastBarAt": "2026-12-22T14:30:00+00:00",
+      "dayLow": 722.76,
+      "dayHigh": 737.0,
+      "lastBarAt": "2026-12-23T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -6911,13 +6915,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 51,
+        "score": 47,
         "max": 80,
         "components": {
           "analyst": 10,
           "growth": 7,
           "valuation": 10,
-          "momentum": 8,
+          "momentum": 4,
           "insider": 10,
           "institutional": 6
         }
@@ -19512,10 +19516,10 @@
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc.",
-      "price": 205.75,
-      "change": -1.29,
-      "changePercentage": -0.6231,
-      "volume": 18902500,
+      "price": 207.83,
+      "change": 2.08,
+      "changePercentage": 1.0109,
+      "volume": 18166600,
       "dailyCloses": [
         [
           "2025-12-24",
@@ -20516,11 +20520,15 @@
         [
           "2026-12-22",
           205.75
+        ],
+        [
+          "2026-12-23",
+          207.83
         ]
       ],
-      "dayLow": 202.0,
-      "dayHigh": 206.25,
-      "lastBarAt": "2026-12-22T14:30:00+00:00",
+      "dayLow": 203.33,
+      "dayHigh": 208.53,
+      "lastBarAt": "2026-12-23T14:30:00+00:00",
       "marketCap": null,
       "quoteSource": "Yahoo Finance chart",
       "fundamentals": {
@@ -20644,13 +20652,13 @@
         "analyst": false
       },
       "radar": {
-        "score": 50,
+        "score": 54,
         "max": 80,
         "components": {
           "analyst": 7,
           "growth": 15,
           "valuation": 10,
-          "momentum": 4,
+          "momentum": 8,
           "insider": 10,
           "institutional": 4
         }
@@ -22939,9 +22947,9 @@
       },
       "freshness": {
         "quote": true,
-        "growth": true,
-        "ratios": true,
-        "analyst": true
+        "growth": false,
+        "ratios": false,
+        "analyst": false
       },
       "radar": {
         "score": 65,
