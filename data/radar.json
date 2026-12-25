@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T15:06:21.134832+00:00",
+  "updated_at": "2026-12-25T20:49:22.142167+00:00",
   "score_version": "0.7.0",
   "current_score_max": 80,
   "universe_size": 20,
   "quote_provider": "Yahoo Finance chart / cache fallback",
   "fmp_refresh_symbols": [
-    "AVGO",
-    "ORCL"
+    "NFLX",
+    "JPM"
   ],
   "quote_status": {
     "fresh": 20,
@@ -12551,14 +12551,14 @@
         "revenueGrowth": 0.15851068919677527,
         "netIncomeGrowth": 0.26052182421408804,
         "epsGrowth": 0.2709359605911332,
-        "pe": 17.954545454545457,
-        "peg": 0.41668096054888537
+        "pe": 18.63352272727273,
+        "peg": 0.4324383576329334
       },
       "analyst": {
-        "targetConsensus": 86.25,
-        "targetHigh": 141,
+        "targetConsensus": 83.54,
+        "targetHigh": 125,
         "targetLow": 57,
-        "targetMedian": 85
+        "targetMedian": 84.5
       },
       "insider": {
         "score": 10,
@@ -12663,15 +12663,15 @@
       },
       "freshness": {
         "quote": true,
-        "growth": false,
-        "ratios": false,
-        "analyst": false
+        "growth": true,
+        "ratios": true,
+        "analyst": true
       },
       "radar": {
-        "score": 56,
+        "score": 54,
         "max": 80,
         "components": {
-          "analyst": 15,
+          "analyst": 13,
           "growth": 13,
           "valuation": 10,
           "momentum": 8,
@@ -13702,14 +13702,14 @@
         "revenueGrowth": 0.03307372160612137,
         "netIncomeGrowth": -0.02433685074652392,
         "epsGrowth": 0.013137948458817664,
-        "pe": 12.876884422110553,
-        "peg": 0.713696909203553
+        "pe": 13.044388609715243,
+        "peg": 0.722980771437095
       },
       "analyst": {
-        "targetConsensus": 371.42,
+        "targetConsensus": 372.85,
         "targetHigh": 425,
         "targetLow": 312,
-        "targetMedian": 372.5
+        "targetMedian": 375
       },
       "insider": {
         "score": 10,
@@ -13741,9 +13741,9 @@
       },
       "freshness": {
         "quote": true,
-        "growth": false,
-        "ratios": false,
-        "analyst": false
+        "growth": true,
+        "ratios": true,
+        "analyst": true
       },
       "radar": {
         "score": 40,
