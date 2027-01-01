@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01T11:44:50.475747+00:00",
+  "updated_at": "2027-01-01T20:22:33.974039+00:00",
   "score_version": "0.7.0",
   "current_score_max": 80,
   "universe_size": 20,
   "quote_provider": "Yahoo Finance chart / cache fallback",
   "fmp_refresh_symbols": [
-    "QCOM",
-    "INTC"
+    "AAPL",
+    "MSFT"
   ],
   "quote_status": {
     "fresh": 20,
@@ -1035,8 +1035,8 @@
         "revenueGrowth": 0.1505979656911628,
         "netIncomeGrowth": 0.18002856887777877,
         "epsGrowth": 0.20293724966622156,
-        "pe": 38.11320754716981,
-        "peg": 1.8633123689727438
+        "pe": 37.43951165371809,
+        "peg": 1.830376125292882
       },
       "analyst": {
         "targetConsensus": 343.7,
@@ -1153,9 +1153,9 @@
       },
       "freshness": {
         "quote": true,
-        "growth": false,
-        "ratios": false,
-        "analyst": false
+        "growth": true,
+        "ratios": true,
+        "analyst": true
       },
       "radar": {
         "score": 41,
@@ -2192,8 +2192,8 @@
         "revenueGrowth": 0.1778868679984666,
         "netIncomeGrowth": 0.3134279990572708,
         "epsGrowth": 0.3138686131386862,
-        "pe": 24.054166666666667,
-        "peg": 0.665026960784313
+        "pe": 23.81822916666667,
+        "peg": 0.6585039828431366
       },
       "analyst": {
         "targetConsensus": 617.97,
@@ -2304,9 +2304,9 @@
       },
       "freshness": {
         "quote": true,
-        "growth": false,
-        "ratios": false,
-        "analyst": false
+        "growth": true,
+        "ratios": true,
+        "analyst": true
       },
       "radar": {
         "score": 62,
@@ -22947,9 +22947,9 @@
       },
       "freshness": {
         "quote": true,
-        "growth": true,
-        "ratios": true,
-        "analyst": true
+        "growth": false,
+        "ratios": false,
+        "analyst": false
       },
       "radar": {
         "score": 59,
